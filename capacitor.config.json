@@ -1,0 +1,6 @@
+{
+  "appId": "ir.academic.studentapp",
+  "appName": "پایش تحصیلی",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
